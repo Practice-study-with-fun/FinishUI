@@ -34,6 +34,15 @@ export default function HomePage() {
                 <p className="text-green-100 text-sm">Access comprehensive learning resources</p>
               </div>
             </Link>
+
+            {/* PDF Viewer Button */}
+            <Link href="/pdf" className="group block">
+              <div className="bg-purple-600 hover:bg-purple-700 transition-all duration-200 rounded-xl p-6 text-center shadow-lg hover:shadow-xl transform hover:scale-105">
+                <div className="text-4xl mb-3">📄</div>
+                <h2 className="text-xl font-semibold mb-2">Advanced PDF Viewer</h2>
+                <p className="text-purple-100 text-sm">Professional PDF viewer with all features</p>
+              </div>
+            </Link>
           </div>
         </div>
       </main>

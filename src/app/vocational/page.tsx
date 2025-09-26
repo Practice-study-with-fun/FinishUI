@@ -14,7 +14,7 @@ export default function page() {
         <div className="btns justify-center align-center grid gap-10 mt-60">
             
     <button><Link href ="/vocational/nine">Class-Nine</Link></button>
-    <button><Link href ="/vocational/ten">Class-Ten</Link></button>
+    
     </div>
       
     </div>
