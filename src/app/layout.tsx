@@ -4,6 +4,7 @@ import "./globals.css";
 import ServiceWorkerRegister from "./sw-register";
 import ClientAIAssistant from "@/components/ClientAIAssistant";
 import PWAInstall from "@/components/PWAInstall";
+import { ThemeProvider } from "@/contexts/ThemeContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -47,14 +48,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <ServiceWorkerRegister />
-        {children}
-        <PWAInstall />
-        <ClientAIAssistant />
+        <ThemeProvider>
+          <ServiceWorkerRegister />
+          {children}
+          <PWAInstall />
+          <ClientAIAssistant />
+        </ThemeProvider>
       </body>
     </html>
   );
